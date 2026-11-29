@@ -30,7 +30,7 @@ type Product = {
 };
 
 // Numéro WhatsApp : indicatif pays + numéro, sans + ni 0 ni espaces
-const WHATSAPP_NUMBER = '22372910264';
+const WHATSAPP_NUMBER = '225767938596';
 
 type CartItem = Product & { quantity: number };
 type Profile = { display_name: string; role: 'super_admin' | 'owner' | 'staff' };
