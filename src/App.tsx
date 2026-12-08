@@ -37,7 +37,7 @@ type Profile = { display_name: string; role: 'super_admin' | 'owner' | 'staff' }
 type Order = { id: string; customer_name: string; customer_email: string; total: number; status: string; created_at: string };
 
 const fallbackProducts: Product[] = [
-  { id: 'heritage', name: 'SIRANY', slug: 'rouge-heritage', description: 'Pensée pour les femmes audacieuses.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'public/SIRANY.jpeg', accent: '#8e1323' },
+  { id: 'heritage', name: 'SIRANY', slug: 'rouge-heritage', description: 'Pensée pour les femmes audacieuses.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'public/SIRANY.jpeg', accent: '#f8f1f2' },
   { id: 'Le chouchou', name: 'LAGARE', slug: 'Notre LAGARE', description: 'Une texture velours inspirée des terres rouges d’Afrique.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'public/LAGARE.jpeg', accent: '#7d0f27' },
   { id: 'Elite', name: 'LAMAZONE', slug: 'solaire', description: 'Une huile brillante qui révèle la lumière naturelle des lèvres.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'public/LAMAZONE.jpeg', accent: '#b1851e' },
   { id: 'coffret', name: 'PINK RETBA', slug: 'mualips', description: 'Le rituel signature en trois gestes, présenté dans son écrin.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'public/PINK RETBA.jpeg', accent: '#975e0e' },
