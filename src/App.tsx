@@ -37,10 +37,10 @@ type Profile = { display_name: string; role: 'super_admin' | 'owner' | 'staff' }
 type Order = { id: string; customer_name: string; customer_email: string; total: number; status: string; created_at: string };
 
 const fallbackProducts: Product[] = [
-  { id: 'heritage', name: 'Rouge Héritage', slug: 'rouge-heritage', description: 'Un rouge profond, satiné et intensément confortable.', category: 'Lèvres', price: 2900, stock: 24, image_url: 'https://images.pexels.com/photos/36789215/pexels-photo-36789215.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', accent: '#8e1323' },
-  { id: 'kola', name: 'Velours Kola', slug: 'velours-kola', description: 'Une texture velours inspirée des terres rouges d’Afrique.', category: 'Lèvres', price: 2700, stock: 18, image_url: 'https://images.pexels.com/photos/27421762/pexels-photo-27421762.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', accent: '#7d0f27' },
-  { id: 'nectar', name: 'Nectar Solaire', slug: 'nectar-solaire', description: 'Une huile brillante qui révèle la lumière naturelle des lèvres.', category: 'Soin', price: 2400, stock: 30, image_url: 'https://images.pexels.com/photos/36537432/pexels-photo-36537432.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', accent: '#b1851e' },
-  { id: 'coffret', name: 'Coffret Mualips', slug: 'coffret-mualips', description: 'Le rituel signature en trois gestes, présenté dans son écrin.', category: 'Coffrets', price: 6800, stock: 12, image_url: 'https://images.pexels.com/photos/32634176/pexels-photo-32634176.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', accent: '#975e0e' },
+  { id: 'heritage', name: 'SIRANY', slug: 'rouge-heritage', description: 'Pensée pour les femmes audacieuses.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'public/SIRANY.jpeg', accent: '#8e1323' },
+  { id: 'Le chouchou', name: 'LAGARE', slug: 'Notre LAGARE', description: 'Une texture velours inspirée des terres rouges d’Afrique.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'public/LAGARE.jpeg', accent: '#7d0f27' },
+  { id: 'Elite', name: 'LAMAZONE', slug: 'solaire', description: 'Une huile brillante qui révèle la lumière naturelle des lèvres.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'public/LAMAZONE.jpeg', accent: '#b1851e' },
+  { id: 'coffret', name: 'PINK RETBA', slug: 'mualips', description: 'Le rituel signature en trois gestes, présenté dans son écrin.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'public/PINK RETBA.jpeg', accent: '#975e0e' },
 ];
 
 const formatPrice = (price: number) => `${price.toFixed(1).replace('.', ',')} FCFA`;
