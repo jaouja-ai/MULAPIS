@@ -37,10 +37,10 @@ type Profile = { display_name: string; role: 'super_admin' | 'owner' | 'staff' }
 type Order = { id: string; customer_name: string; customer_email: string; total: number; status: string; created_at: string };
 
 const fallbackProducts: Product[] = [
-{ id: 'heritage', name: 'SIRANY', slug: 'rouge-heritage', description: 'Pensée pour les femmes audacieuses.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/SIRANY.jpeg', accent: '#f8f1f2' },
-  { id: 'Le chouchou', name: 'LAGARE', slug: 'Notre LAGARE', description: 'Une texture velours inspirée des terres rouges d’Afrique.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/LAGARE.jpeg', accent: '#7d0f27' },
-  { id: 'Elite', name: 'LAMAZONE', slug: 'solaire', description: 'Une huile brillante qui révèle la lumière naturelle des lèvres.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/LAMAZONE.jpeg', accent: '#b1851e' },
-  { id: 'coffret', name: 'PINK RETBA', slug: 'mualips', description: 'Le rituel signature en trois gestes, présenté dans son écrin.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/PINK%20RETBA.jpeg', accent: '#975e0e' },  
+{ id: 'heritage', name: 'SIRANY', slug: 'rouge-heritage', description: 'Pensée pour les femmes audacieuses.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/SIRANY.jpeg', accent: '#f4e7e9' },
+  { id: 'Le chouchou', name: 'LAGARE', slug: 'Notre LAGARE', description: 'Une texture velours inspirée des terres rouges d’Afrique.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/LAGARE.jpeg', accent: '#f7eaed' },
+  { id: 'Elite', name: 'LAMAZONE', slug: 'solaire', description: 'Une huile brillante qui révèle la lumière naturelle des lèvres.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/LAMAZONE.jpeg', accent: '#ffffffc9' },
+  { id: 'coffret', name: 'PINK RETBA', slug: 'mualips', description: 'Le rituel signature en trois gestes, présenté dans son écrin.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/PINK%20RETBA.jpeg', accent: '#ffffff' },  
 ];
 
 const formatPrice = (price: number) => `${price.toFixed(1).replace('.', ',')} FCFA`;
@@ -124,7 +124,7 @@ function App() {
 
   return (
     <div className="min-h-screen bg-[#f7f3ed] text-[#2b1717]">
-      <div className="announcement"><span>LIVRAISON PARTOUT A ABIDJAN </span><span className="announcement-dot">·</span><span>Un rituel, une histoire</span><span className="announcement-dot">·</span><span>Édition maison africaine</span></div>
+      <div className="announcement"><span>LIVRAISON PARTOUT A ABIDJAN </span><span className="announcement-dot">·</span><span>Un rituel, une histoire</span><span className="announcement-dot">·</span><span>Édition maison  MULAPIS</span></div>
       <header className="site-header">
         <button className="mobile-menu-button" aria-label="Ouvrir le menu" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}><Menu size={21} /></button>
         <a href="#top" className="wordmark" aria-label="Mualips accueil"><div className="logo-img" role="img" aria-label="Mualips" /></a>
@@ -144,7 +144,7 @@ function App() {
       <main id="top">
         <section className="hero-section">
           <div className="hero-copy"><p className="eyebrow">Maison de beauté africaine · Côte d'Ivoire</p><h1>La beauté<br /><em>en héritage.</em></h1><p className="hero-text">Des essentiels lèvres inspirés par nos terres, imaginés pour révéler chaque nuance de vous.</p><button className="button button-dark" onClick={scrollToCollection}>Découvrir la collection <ArrowRight size={17} /></button><div className="hero-signature"><span>01</span><div className="signature-line" /><span>ÉDITION N°01 · 2026</span></div></div>
-          <div className="hero-art"><div className="hero-glow" /><img src="https://images.pexels.com/photos/36789215/pexels-photo-36789215.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Rouge à lèvres rouge dans un écrin doré" /><div className="hero-stamp"><Sparkles size={15} /><span>Formulé<br />avec soin</span></div></div>
+          <div className="hero-art"><div className="hero-glow" /><img src="princip.jpeg" alt="Rouge à lèvres MAISON MULAPIS" /><div className="hero-stamp"><Sparkles size={15} /><span>AUTHENTIQUE<br />.</span></div></div>
         </section>
 
         <section className="promise-strip"><div><span className="promise-number">01</span><strong>Des teintes qui racontent</strong><p>Des couleurs pensées pour toutes nos nuances.</p></div><div><span className="promise-number">02</span><strong>Des formules conscientes</strong><p>Des textures sensorielles et des ingrédients choisis.</p></div><div><span className="promise-number">03</span><strong>Un geste qui rassemble</strong><p>La beauté comme un lien entre générations.</p></div></section>
@@ -164,7 +164,7 @@ function App() {
       {authOpen && <AuthModal onClose={() => setAuthOpen(false)} onSignedIn={(nextProfile) => { setProfile(nextProfile); setAuthOpen(false); setDashboardOpen(true); }} />}
       {dashboardOpen && profile && <DashboardModal profile={profile} products={products} orders={orders} onClose={() => setDashboardOpen(false)} onSignOut={async () => { await supabase?.auth.signOut(); setProfile(null); setOrders([]); setDashboardOpen(false); }} onProductsChange={setProducts} onOrdersChange={setOrders} />}
       {authLoading && <div className="auth-loading" aria-hidden="true" />}
-      {!isSupabaseConfigured && <div className="config-hint">Mode aperçu · connectez votre espace Supabase pour activer les commandes et la gestion.</div>}
+      {!isSupabaseConfigured && <div className="config-hint"> connectez votre espace  pour activer vos commandes .</div>}
     </div>
   );
 }
