@@ -40,7 +40,7 @@ const fallbackProducts: Product[] = [
 { id: 'heritage', name: 'SIRANY', slug: 'rouge-heritage', description: 'Pensée pour les femmes audacieuses.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/SIRANY.jpeg', accent: '#f4e7e9' },
   { id: 'Le chouchou', name: 'LAGARE', slug: 'Notre LAGARE', description: 'Une texture velours inspirée des terres rouges d’Afrique.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/LAGARE.jpeg', accent: '#f7eaed' },
   { id: 'Elite', name: 'LAMAZONE', slug: 'solaire', description: 'Une huile brillante qui révèle la lumière naturelle des lèvres.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/LAMAZONE.jpeg', accent: '#ffffffc9' },
-  { id: 'coffret', name: 'PINK RETBA', slug: 'mualips', description: 'Le rituel signature en trois gestes, présenté dans son écrin.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'PINKRETBE.jpeg', accent: '#ffffff' },  
+  { id: 'coffret', name: 'PINK RETBA', slug: 'mualips', description: 'Le rituel signature en trois gestes, présenté dans son écrin.', category: 'Lèvres', price: 4000, stock: 50, image_url: '/PINKRETBA.jpeg', accent: '#ffffff' },  
    {id: 'coffret', name: 'HOT BISSAP', slug: 'mualips', description: 'l\'essence de la passion.', category: 'Lèvres', price: 4000, stock: 50, image_url: 'BISSAP.jpeg', accent: '#fdfcfc' },  
    {id: 'coffret', name: 'MULAPIS', slug: 'mualips', description: 'Le rituel .', category: 'Visage', price: 2500, stock: 50, image_url: 'MULAPIS.jpeg', accent: '#ffffff' },  
    ];
