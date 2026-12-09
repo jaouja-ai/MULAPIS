@@ -145,7 +145,7 @@ function App() {
 
       <main id="top">
         <section className="hero-section">
-          <div className="hero-copy"><p className="eyebrow">Maison de beauté africaine · Côte d'Ivoire</p><h1>La beauté<br /><h1>YOUR AFRICAN LUXURY LIPCARE.</em></h1><p className="hero-text">Des essentiels lèvres inspirés par nos terres, imaginés pour révéler chaque nuance de vous.</p><button className="button button-dark" onClick={scrollToCollection}>Découvrir la collection <ArrowRight size={17} /></button><div className="hero-signature"><span>01</span><div className="signature-line" /><span>ÉDITION N°01 · 2026</span></div></div>
+          <div className="hero-copy"><p className="eyebrow">Maison de beauté africaine · Côte d'Ivoire</p><h1>La beauté<br /><em>YOUR AFRICAN LUXURY LIPCARE.</em></h1><p className="hero-text">Des essentiels lèvres inspirés par nos terres, imaginés pour révéler chaque nuance de vous.</p><button className="button button-dark" onClick={scrollToCollection}>Découvrir la collection <ArrowRight size={17} /></button><div className="hero-signature"><span>01</span><div className="signature-line" /><span>ÉDITION </span></div></div>
           <div className="hero-art"><div className="hero-glow" /><img src="princip.jpeg" alt="Rouge à lèvres MAISON MULAPIS" /><div className="hero-stamp"><Sparkles size={15} /><span>AUTHENTIQUE<br />.</span></div></div>
         </section>
 
